@@ -31,7 +31,7 @@ CFC checks cover static logic. Graphics generation works offline with the includ
 
 | Provider | What you need |
 |---|---|
-| **ChatGPT / Codex** | ChatGPT sign-in and a separately installed supported Codex runtime; uses your plan's Codex allowance. |
+| **ChatGPT / Codex** | ChatGPT sign-in uses your plan’s Codex allowance. Download the verified CLI in AI connections or use a supported installation. |
 | **GitHub Copilot** | Licensed Copilot account with permitted access; Siemens managed work sign-in supported. Matching runtime included. |
 | **Claude API** | Anthropic API key; separate API usage and billing. |
 | **Gemini API** | Google Gemini API key; separate API quota or billing. |
