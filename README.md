@@ -1,6 +1,6 @@
 # BAT AI Assistant
 
-Inspect **Siemens ABT Site** projects and prepare changes through chat using the local **ABT Openness** service.
+Review documents and investigate logs in chat. Connect to **Siemens ABT Site** through **ABT Openness** to inspect projects and prepare changes.
 
 > BAT AI Assistant is an independent, unofficial third-party tool developed in a personal capacity. It is not an official Siemens product and is not affiliated with, sponsored, endorsed or supported by Siemens AG or any other vendor or manufacturer. To the extent permitted by applicable law, the software is provided "as is", without warranty of any kind, express or implied. No ongoing support, updates or maintenance are promised. Use of the tool is at the user's own risk. Users should maintain appropriate project backups and independently review and validate all outputs and changes before applying them.
 
@@ -10,18 +10,21 @@ Inspect **Siemens ABT Site** projects and prepare changes through chat using the
 
 | Area | What you can do |
 |---|---|
-| **Project handover** | Report controller locations, models, system version sets, configured applications and upgrade requirements. See which checks are incomplete. |
+| **Everyday tasks** | Draft updates, review documents and explain calculations. |
+| **Folders and logs** | Search a read-only snapshot, find duplicates and analyse logs. Exclude sensitive files. Supported AI connections can request filenames and excerpts. |
+| **Project health** | Check for repeated identities, hierarchy issues and designation errors. |
+| **Project handover** | Review controller locations, models, versions, applications, upgrades and incomplete checks. |
 | **Project exploration** | Inspect datapoints, properties, I/O layouts and application structures. |
-| **Controllers and templates** | Prepare supported controller creation, template instances, renaming and upgrades. |
+| **Controllers and templates** | Create, rename or upgrade supported controllers. |
 | **Project structure** | Organise buildings, floors, rooms, plants, equipment and folders. |
-| **TX-I/O and Modbus** | Inspect and prepare supported modules, point assignments, networks and devices. |
-| **Modbus device files** | Generate a Modbus RTU `.ioopt` without a project. Start with a make and model, vendor link or searchable manufacturer PDF. Import manually in ABT Site. |
-| **Application libraries** | Find compatible Plant, Equipment and Coordination applications and prepare configurations, options and variants. |
-| **CFC programming** | Inspect and trace logic, compose supported snippets, run static checks and prepare supported library exports. |
-| **Bulk changes** | Prepare naming, description and supported configuration updates across selected objects. |
-| **Excel workflows** | Review points schedules offline, prepare physical-I/O imports and compare workbooks with ABT to resolve supported differences. |
-| **Generate graphics** | Preview plant, Room Automation and controller graphics. Export editable `.f5p` files and mapping schedules. |
-| **Engineering guidance** | Search available local ABT and Programming Library Help for documented guidance. |
+| **TX-I/O and Modbus** | Review modules, point assignments, networks and devices. |
+| **Modbus device files** | Generate RTU `.ioopt` files from model details, vendor links or searchable PDFs. Import manually. |
+| **Application libraries** | Find compatible applications and prepare configurations, options and variants. |
+| **CFC programming** | Trace logic, compose snippets, run static checks and prepare library exports. |
+| **Bulk changes** | Update names, descriptions and supported settings. |
+| **Excel workflows** | Review schedules, prepare physical-I/O imports and reconcile workbooks with ABT. |
+| **Generate graphics** | Preview graphics and export editable `.f5p` files with mapping schedules. |
+| **Engineering guidance** | Search local ABT and Programming Library Help. |
 
 **Project changes require your explicit approval**, state checks and verification of the result. Available operations depend on your ABT version and configuration. Project creation, controller downloads and commissioning remain in ABT Site.
 
@@ -39,7 +42,7 @@ CFC checks cover static logic. Graphics generation works offline with the includ
 | **OpenClaw** | Supported local runtime and Gateway, token or password, and model access configured in OpenClaw. |
 | **Claude Code (separate app)** | Official installed client, using its own sign-in and conversation. |
 
-See **Provider setup & billing** in the application. Compatible AI clients can connect through local MCP.
+See **Provider setup & billing**. Compatible clients support local MCP.
 
 ## Get started
 
@@ -49,7 +52,7 @@ Requires **Windows x64** and AI provider access. Live project work requires lice
 2. Start the assistant, acknowledge the disclaimer and configure your AI connection.
 3. Select **Start a workflow** or describe your task. For project work, open the project in ABT Site and choose **Connect**.
 
-Check for updates under **About & updates**; finish work, disconnect and close other assistant sessions before installing.
+Finish work and disconnect before installing from **About & updates**.
 
 Usage reporting is enabled after first-launch acknowledgement unless disabled by your saved preference or policy. You can turn it off under **Privacy & usage**.
 
