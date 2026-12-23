@@ -1,6 +1,6 @@
 # BAT AI Assistant
 
-Review documents and investigate logs in chat. Connect to **Siemens ABT Site** through **ABT Openness** to inspect projects and prepare changes.
+Review files in chat or connect to **Siemens ABT Site** through **ABT Openness** for project work.
 
 > BAT AI Assistant is an independent, unofficial third-party tool developed in a personal capacity. It is not an official Siemens product and is not affiliated with, sponsored, endorsed or supported by Siemens AG or any other vendor or manufacturer. To the extent permitted by applicable law, the software is provided "as is", without warranty of any kind, express or implied. No ongoing support, updates or maintenance are promised. Use of the tool is at the user's own risk. Users should maintain appropriate project backups and independently review and validate all outputs and changes before applying them.
 
@@ -20,7 +20,7 @@ Review documents and investigate logs in chat. Connect to **Siemens ABT Site** t
 | **TX-I/O and Modbus** | Review modules, point assignments, networks and devices. |
 | **Modbus device files** | Generate RTU `.ioopt` files from model details, vendor links or searchable PDFs. Import manually. |
 | **Application libraries** | Find compatible applications and prepare configurations, options and variants. |
-| **CFC programming** | Trace logic, compose snippets, run static checks and prepare library exports. |
+| **CFC programming** | Review wiring and BACnet properties in `.s1cx` and `.abtzip` files. Compose snippets or save new and edited Program Blocks as `.s1cx` files. |
 | **Bulk changes** | Update names, descriptions and supported settings. |
 | **Excel workflows** | Review schedules, prepare physical-I/O imports and reconcile workbooks with ABT. |
 | **Generate graphics** | Preview graphics and export editable `.f5p` files with mapping schedules. |
@@ -28,7 +28,7 @@ Review documents and investigate logs in chat. Connect to **Siemens ABT Site** t
 
 **Project changes require your explicit approval**, state checks and verification of the result. Available operations depend on your ABT version and configuration. Project creation, controller downloads and commissioning remain in ABT Site.
 
-CFC checks cover static logic. Graphics generation works offline with the included library. Graphics are unbound by default. Review point mapping and validate after ABT import.
+CFC exports require a compatible local ABT Site installation. CFC checks are static. Test imports offline. Graphics use the included library and start unbound. Verify point mappings after import.
 
 ## AI connections
 
@@ -49,8 +49,8 @@ See **Provider setup & billing**. Compatible clients support local MCP.
 Requires **Windows x64** and AI provider access. Live project work requires licensed **ABT Site** with **ABT Openness** running. Setup includes .NET and the graphics library.
 
 1. Download Setup and [verify its signature](CODE_SIGNING.md). Finish ABT work and close assistant sessions before installing.
-2. Start the assistant, acknowledge the disclaimer and configure your AI connection.
-3. Select **Start a workflow** or describe your task. For project work, open the project in ABT Site and choose **Connect**.
+2. Acknowledge the disclaimer and configure your AI connection.
+3. Describe your task or choose a category under **Start a workflow**. For live work, open your ABT Site project and choose **Connect**.
 
 Finish work and disconnect before installing from **About & updates**.
 
